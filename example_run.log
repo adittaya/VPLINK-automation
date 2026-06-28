@@ -1,0 +1,172 @@
+16:46:41 [0s] Target: https://vplink.in/UbpV2D
+16:46:48 [6s] 
+--- PAGE 1: https://whatsgrouphub.com/educationinsurancess/fully-funded-medical-scholarships-in-uk-for-foreign-students-2026/ (20630c, 48el) ---
+16:46:48 [6s]   Skip to content
+16:46:48 [6s]   [A#] "Skip to content" @y=-1
+16:46:48 [6s]   [A#] "" @y=37
+16:46:48 [6s]   [A#] "Home" @y=20
+16:46:48 [7s]   Type: content_action
+16:47:05 [24s]   Searching for bottom Continue button...
+16:47:38 [57s]   Clicked: bottom continue (tp-snp2)
+16:47:40 [59s] 
+--- PAGE 2: https://krishitalk.com/educatehub/reasons-why-you-should-buy-travel-insurance/ (14324c, 76el) ---
+16:47:40 [59s]   Skip to content
+16:47:40 [59s]   [A#] "Skip to content" @y=-1
+16:47:40 [59s]   [A#] "Krishi Talk" @y=38
+16:47:40 [59s]   [A#] "Contact US" @y=110
+16:47:40 [59s]   Type: content_action
+16:47:40 [59s]   Searching for bottom Continue button...
+16:48:02 [80s]   JS text fallback...
+16:48:07 [85s]   Clicked: window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function(
+16:48:09 [87s] 
+--- PAGE 3: https://krishitalk.com/educatehub/reasons-why-you-should-buy-travel-insurance/ (14324c, 76el) ---
+16:48:09 [87s]   Skip to content
+16:48:09 [87s]   [A#] "Skip to content" @y=-8252
+16:48:09 [87s]   [A#] "Krishi Talk" @y=-8213
+16:48:09 [87s]   [A#] "Contact US" @y=-8141
+16:48:09 [87s]   Type: content_action
+16:48:09 [88s]   Searching for bottom Continue button...
+16:48:19 [98s]   Clicked: bottom continue (tp-snp2)
+16:48:21 [100s] 
+--- PAGE 4: https://krishitalk.com/educatehub/reasons-why-you-should-buy-travel-insurance/ (14320c, 77el) ---
+16:48:21 [100s]   Skip to content
+16:48:21 [100s]   [A#] "Skip to content" @y=-8134
+16:48:21 [100s]   [A#] "Krishi Talk" @y=-8095
+16:48:21 [100s]   [A#] "Contact US" @y=-8023
+16:48:21 [100s]   Type: content_action
+16:48:21 [100s]   Searching for bottom Continue button...
+16:48:27 [106s]   Clicked: bottom continue (tp-snp2)
+16:48:29 [108s] 
+--- PAGE 5: https://krishitalk.com/educatehub/reasons-why-you-should-buy-travel-insurance/ (14320c, 77el) ---
+16:48:29 [108s]   Skip to content
+16:48:29 [108s]   [A#] "Skip to content" @y=-8312
+16:48:29 [108s]   [A#] "Krishi Talk" @y=-8273
+16:48:29 [108s]   [A#] "Contact US" @y=-8201
+16:48:29 [108s]   Type: content_action
+16:48:30 [108s]   Searching for bottom Continue button...
+16:48:36 [115s]   Clicked: bottom continue (tp-snp2)
+16:48:38 [117s] 
+--- PAGE 6: https://krishitalk.com/educatehub/reasons-why-you-should-buy-travel-insurance/ (14320c, 77el) ---
+16:48:38 [117s]   Skip to content
+16:48:38 [117s]   [A#] "Skip to content" @y=-8312
+16:48:38 [117s]   [A#] "Krishi Talk" @y=-8273
+16:48:38 [117s]   [A#] "Contact US" @y=-8201
+16:48:38 [117s]   Type: content_action
+16:48:38 [117s]   Searching for bottom Continue button...
+16:48:45 [124s]   Clicked: bottom continue (tp-snp2)
+16:48:47 [126s] 
+--- PAGE 7: https://krishitalk.com/educatehub/best-mortgage-rates-in-2025/ (19609c, 86el) ---
+16:48:47 [126s]   Skip to content
+16:48:47 [126s]   [A#] "Skip to content" @y=-1
+16:48:47 [126s]   [A#] "Krishi Talk" @y=38
+16:48:47 [126s]   [A#] "Contact US" @y=110
+16:48:47 [126s]   Type: content_action
+16:48:47 [126s]   Searching for bottom Continue button...
+16:49:14 [152s]   JS text fallback...
+16:49:19 [157s]   Clicked: window.googletag = window.googletag || {cmd: []};
+  googletag.cmd.push(function(
+16:49:21 [159s] 
+--- PAGE 8: https://krishitalk.com/educatehub/best-mortgage-rates-in-2025/ (19605c, 87el) ---
+16:49:21 [159s]   Skip to content
+16:49:21 [159s]   [A#] "Skip to content" @y=-11485
+16:49:21 [159s]   [A#] "Krishi Talk" @y=-11446
+16:49:21 [159s]   [A#] "Contact US" @y=-11374
+16:49:21 [160s]   Type: content_action
+16:49:21 [160s]   Searching for bottom Continue button...
+16:49:27 [166s]   Clicked: bottom continue (tp-snp2)
+16:49:29 [168s] 
+--- PAGE 9: https://krishitalk.com/educatehub/best-mortgage-rates-in-2025/ (19605c, 87el) ---
+16:49:29 [168s]   Skip to content
+16:49:29 [168s]   [A#] "Skip to content" @y=-11529
+16:49:29 [168s]   [A#] "Krishi Talk" @y=-11490
+16:49:29 [168s]   [A#] "Contact US" @y=-11418
+16:49:29 [168s]   Type: content_action
+16:49:29 [168s]   Searching for bottom Continue button...
+16:49:36 [175s]   Clicked: bottom continue (tp-snp2)
+16:49:38 [177s] 
+--- PAGE 10: https://krishitalk.com/educatehub/best-mortgage-rates-in-2025/ (19605c, 87el) ---
+16:49:38 [177s]   Skip to content
+16:49:38 [177s]   [A#] "Skip to content" @y=-11529
+16:49:38 [177s]   [A#] "Krishi Talk" @y=-11490
+16:49:38 [177s]   [A#] "Contact US" @y=-11418
+16:49:38 [177s]   Type: content_action
+16:49:38 [177s]   Searching for bottom Continue button...
+16:49:45 [183s]   Clicked: bottom continue (tp-snp2)
+16:49:47 [185s] 
+--- PAGE 11: https://krishitalk.com/educatehub/best-mortgage-rates-in-2025/ (19605c, 87el) ---
+16:49:47 [185s]   Skip to content
+16:49:47 [185s]   [A#] "Skip to content" @y=-11529
+16:49:47 [185s]   [A#] "Krishi Talk" @y=-11490
+16:49:47 [185s]   [A#] "Contact US" @y=-11418
+16:49:47 [185s]   Type: content_action
+16:49:47 [186s]   Searching for bottom Continue button...
+16:49:54 [193s]   Clicked: bottom continue (tp-snp2)
+16:49:56 [195s] 
+--- PAGE 12: https://krishitalk.com/educatehub/best-cities-for-real-estate-investment-in-the-world/ (24497c, 32el) ---
+16:49:56 [195s]   Skip to content
+16:49:56 [195s]   [A#] "Skip to content" @y=-1
+16:49:56 [195s]   [A#] "Krishi Talk" @y=38
+16:49:56 [195s]   [A#] "Contact US" @y=110
+16:49:56 [195s]   Type: content_action
+16:49:56 [195s]   Searching for bottom Continue button...
+16:50:26 [225s]   Clicked: continue (a)
+16:50:28 [227s] 
+--- PAGE 13: https://krishitalk.com/educatehub/best-cities-for-real-estate-investment-in-the-world/ (24497c, 32el) ---
+16:50:28 [227s]   Skip to content
+16:50:28 [227s]   [A#] "Skip to content" @y=-1
+16:50:28 [227s]   [A#] "Krishi Talk" @y=38
+16:50:28 [227s]   [A#] "Contact US" @y=110
+16:50:28 [227s]   Type: content_action
+16:50:28 [227s]   Searching for bottom Continue button...
+16:50:58 [256s]   Clicked: bottom continue (btn7)
+16:51:00 [258s] 
+--- PAGE 14: https://krishitalk.com/educatehub/top-5-tax-hacks-every-small-business-owner-should-use/ (19080c, 86el) ---
+16:51:00 [258s]   Skip to content
+16:51:00 [258s]   [A#] "Skip to content" @y=-1
+16:51:00 [258s]   [A#] "Krishi Talk" @y=38
+16:51:00 [258s]   [A#] "Contact US" @y=110
+16:51:00 [258s]   Type: content_action
+16:51:00 [259s]   Searching for bottom Continue button...
+16:51:22 [281s]   Clicked: continue (a)
+16:51:24 [283s] 
+--- PAGE 15: https://vplink.in/UbpV2D (235c, 15el) ---
+16:51:24 [283s]   Home
+16:51:24 [283s]   [A#] "" @y=28
+16:51:24 [283s]   [A#] "Home" @y=12
+16:51:24 [283s]   [A#] "Publisher Rates" @y=12
+16:51:24 [283s]   Type: gate_action
+16:51:24 [283s]   Gate page — polling for buttons...
+16:51:24 [283s]   [get link (id)] at t=0s
+16:51:29 [288s]   → https://vplink.in/UbpV2D
+16:51:31 [290s] 
+--- PAGE 16: https://vplink.in/UbpV2D (229c, 15el) ---
+16:51:31 [290s]   Home
+16:51:31 [290s]   [A#] "" @y=28
+16:51:31 [290s]   [A#] "Home" @y=12
+16:51:31 [290s]   [A#] "Publisher Rates" @y=12
+16:51:31 [290s]   Type: gate_action
+16:51:32 [290s]   Gate page — polling for buttons...
+16:51:32 [290s]   [get link (id)] at t=0s
+16:51:37 [296s]   ★ New tab: https://capecutapk.com/
+16:51:37 [296s] 
+============================================================
+16:51:37 [296s] DESTINATION (296s): https://capecutapk.com/
+16:51:37 [296s] ============================================================
+
+https://capecutapk.com/
+Exception ignored in: <function BaseSubprocessTransport.__del__ at 0x7816cdfada80>
+Traceback (most recent call last):
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/base_subprocess.py", line 126, in __del__
+    self.close()
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/base_subprocess.py", line 104, in close
+    proto.pipe.close()
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/unix_events.py", line 767, in close
+    self.write_eof()
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/unix_events.py", line 753, in write_eof
+    self._loop.call_soon(self._call_connection_lost, None)
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/base_events.py", line 792, in call_soon
+    self._check_closed()
+  File "/home/codespace/.python/current/lib/python3.12/asyncio/base_events.py", line 539, in _check_closed
+    raise RuntimeError('Event loop is closed')
+RuntimeError: Event loop is closed
